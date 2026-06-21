@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sani Musa | Freelance Developer</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header class="header">
+    <div class="logo">Sani <span>Musa</span></div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- HERO -->
+<section id="home" class="hero">
+
+    <div class="hero-box">
+
+        <div class="hero-image">
+            <img src="images/profile.jpg" alt="Sani Musa">
+        </div>
+
+        <h1>Hi, I'm <span>Sani Musa</span></h1>
+
+        <h2>Building Modern Web & Android Apps</h2>
+
+        <div class="about-box">
+            <p>
+                I build professional web and mobile applications using HTML, CSS, JavaScript, and Android development tools. I create fast, responsive, and user-friendly digital solutions.
+            </p>
+        </div>
+
+        <a href="#contact" class="btn">Hire Me</a>
+
+    </div>
+
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section">
+    <h2>About Me</h2>
+    <p>I am a freelance developer focused on building clean websites, Android apps, and business systems.</p>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="section dark">
+    <h2>Services</h2>
+
+    <div class="cards">
+
+        <a class="card" href="#" onclick="openHR(event, 'hr-management-app/hr.html')">
+            HR Management System
+        </a>
+
+        <a class="card" href="projects/weather.html">
+            Weather App
+        </a>
+
+        <a class="card" href="projects/calculator.html">
+            Calculator App
+        </a>
+
+        <a class="card" href="projects/portfolio.html">
+            Portfolio Website
+        </a>
+
+    </div>
+</section>
+
+
+
+<!-- CONTACT -->
+<section id="contact" class="section dark">
+    <h2>Contact Me</h2>
+
+    <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Your Project Details"></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 Sani Musa | Freelance Developer</p>
+</footer>
+
+<!-- WELCOME SCREEN -->
+<div id="welcomeScreen" class="overlay">
+    <div class="welcome-box">
+
+        <h2>Welcome 👋</h2>
+
+        <p class="intro">Opening HR Management System...</p>
+
+        <div class="comment-box">
+            <p>💬 “A clean and efficient HR system for managing employees and payroll.”</p>
+            <p>💬 “Built with modern UI for easy staff tracking.”</p>
+            <p>💬 “Designed for real business use with scalable structure.”</p>
+        </div>
+
+        <p class="loading-text">Loading...</p>
+
+    </div>
+</div>
+
+<!-- LOADER -->
+<div id="loader" class="loader">
+    <div class="spinner"></div>
+</div>
+
+<!-- SCRIPT (ONLY ONCE) -->
+<script src="script.js"></script>
+
+</body>
+</html>

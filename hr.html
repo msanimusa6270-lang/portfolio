@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HR Dashboard</title>
+
+<link rel="stylesheet" href="../style.css">
+
+</head>
+
+<body>
+
+<div class="hr-layout">
+
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+        <h2>HR Panel</h2>
+
+        <a href="#">Dashboard</a>
+        <a href="#">Employees</a>
+        <a href="#">Attendance</a>
+        <a href="#">Payroll</a>
+        <a href="../index.html">Back to Portfolio</a>
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <div class="main">
+
+        <h1>HR Management Dashboard</h1>
+
+        <!-- KPI CARDS -->
+        <div class="kpi-grid">
+
+            <div class="kpi-card">
+                <h3>Total Employees</h3>
+                <p>128</p>
+            </div>
+
+            <div class="kpi-card">
+                <h3>Active Today</h3>
+                <p>96</p>
+            </div>
+
+            <div class="kpi-card">
+                <h3>Pending Payroll</h3>
+                <p>12</p>
+            </div>
+
+            <div class="kpi-card">
+                <h3>Departments</h3>
+                <p>6</p>
+            </div>
+
+        </div>
+
+        <!-- SEARCH -->
+        <input type="text" id="searchInput" placeholder="Search employee...">
+
+        <!-- TABLE -->
+        <table>
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Position</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+
+            <tbody id="employeeTable">
+
+                <tr>
+                    <td>John Doe</td>
+                    <td>Manager</td>
+                    <td>Active</td>
+                </tr>
+
+                <tr>
+                    <td>Mary Smith</td>
+                    <td>HR Officer</td>
+                    <td>Active</td>
+                </tr>
+
+                <tr>
+                    <td>James Brown</td>
+                    <td>Developer</td>
+                    <td>Inactive</td>
+                </tr>
+
+            </tbody>
+        </table>
+
+    </div>
